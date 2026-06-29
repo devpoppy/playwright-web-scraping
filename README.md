@@ -1,11 +1,5 @@
 # Web Scraping With Playwright
 
-[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=playwright-web-scraping-github&transaction_id=102f49063ab94276ae8f116d224b67)
-
-[![](https://dcbadge.limes.pink/api/server/Pds3gBmKMH?style=for-the-badge&theme=discord)](https://discord.gg/Pds3gBmKMH) [![YouTube](https://img.shields.io/badge/YouTube-Oxylabs-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@oxylabs)
-
-[<img src="https://img.shields.io/static/v1?label=&message=Playwright&color=brightgreen" />](https://github.com/topics/playwright) [<img src="https://img.shields.io/static/v1?label=&message=Web%20Scraping&color=important" />](https://github.com/topics/web-scraping)
-
 - [Web Scraping With Playwright](#web-scraping-with-playwright)
   - [Support for proxies in Playwright](#support-for-proxies-in-playwright)
     - [Node.js](#nodejs)
@@ -23,8 +17,6 @@
     - [Node JS](#node-js-2)
 
 This article discusses everything you need to know about news scraping, including the benefits and use cases of news scraping as well as how you can use Python to create an article scraper.
-
-For a detailed explanation, see our [blog post](https://oxy.yt/erHw).
 
 ## Support for proxies in Playwright
 
